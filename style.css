@@ -176,6 +176,20 @@ body {
   background-color: var(--accent-dark);
   transform: translateY(-1px);
 }
+.hero {
+  padding: 3.5rem 0 3rem;
+  color: #ffffff;
+
+  /* الخلفية من الصورة التي عندك */
+  background-image: url("images/oldsanaa.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+   background-image:
+    linear-gradient(135deg, rgba(0,0,0,0.55), rgba(0,0,0,0.4)),
+    url("images/oldsanaa.jpg");
+}
+
 
 .hero-image {
   display: flex;
